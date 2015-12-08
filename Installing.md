@@ -4,6 +4,6 @@ To build this package, you'll need a ROS package that exports the c_library head
 2. Install catkin tools <https://catkin-tools.readthedocs.org/en/latest/installing.html>  
 3. Set the config options  
     `catkin config --install`  
-    `catkin config --cmake-args -DMAVLINK_DIALECT=cmu_mavlink`  
+    `catkin config --cmake-args -DMAVLINK_DIALECT=pixhawk`  
 4. Build!  
     `catkin build`
